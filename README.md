@@ -6,3 +6,9 @@ This repository is a fork of [mldsa-native](https://github.com/pq-code-package/m
 * The [TF-PSA-Crypto repository](https://github.com/Mbed-TLS/TF-PSA-Crypto), if you are using TF-PSA-Crypto.
 
 We aim to keep this fork up to date with all applicable upstream security fixes and major bug fixes. Other improvements will be synchronized at a pace that remains to be defined.
+
+## Branches
+
+* `development` is the branch used in TF-PSA-Crypto's `development` branch.
+  It normally tracks upstream releases.
+* `home` contains this readme file and little more.
